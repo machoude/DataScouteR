@@ -9,8 +9,7 @@ Authors@R: c(
       role = c("aut", "cre")
     )
   )
-Description: This package provides a 1-20 rating system for players 
-    across 9 leagues,using real data from FBref and weighted by Opta Power Rankings.
+Description: This package provides a 1-20 rating system for players across 25 leagues.
 Imports: 
     dplyr,
     magrittr,

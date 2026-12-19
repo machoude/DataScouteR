@@ -1,18 +1,19 @@
-#' Final Goalkeeper Ratings
+#' Goalkeeper Ratings
 #'
-#' A dataset containing weighted ratings for goalkeepers across 9 leagues.
+#' Goalkeeper ratings for the 2026/27 season across 25 divisions,
+#' scaled from 1 to 20.
 #'
 #' @format A data frame with the following columns:
 #' \describe{
 #'   \item{Player}{Goalkeeper name}
-#'   \item{Division}{League division}
-#'   \item{Squad}{Club}
-#'   \item{Pos}{Position}
-#'   \item{Age}{Age}
-#'   \item{MatchesPlayed}{Number of matches played}
+#'   \item{Nationality}{Nationality}
+#'   \item{Position}{Position}
+#'   \item{Team}{Club}
+#'   \item{Division}{League code, e.g. ENG1}
 #'   \item{ShotStopping}{Shot-stopping rating (1–20)}
 #'   \item{Passing}{Passing rating (1–20)}
+#'   \item{LongBalls}{Long-ball rating (1–20)}
 #'   \item{CrossStopping}{Cross-stopping rating (1–20)}
-#'   \item{Sweeper}{Sweeper-keeper rating (1–20)}
+#'   \item{Sweeping}{Sweeping rating (1–20)}
 #' }
 "gk"

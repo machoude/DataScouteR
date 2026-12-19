@@ -8,8 +8,8 @@ website:
     left:
       - text: "Description"
         href: index.qmd
-      - text: "Attributes"
-        href: attributes.qmd
+      - text: "Players"
+        href: players.qmd
 
 format:
   html:

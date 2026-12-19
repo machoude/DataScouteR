@@ -1,0 +1,82 @@
+---
+title: "Players"
+format:
+  html:
+    page-layout: full
+    toc: false
+execute:
+  echo: false
+  warning: false
+---
+
+Ratings for the 2026/27 season, from 1 to 20. Click a column name to sort, or use the boxes under the column names to filter.
+
+```{r}
+library(DT)
+
+for (p in c("gk", "dc", "wb", "cm", "w", "fw")) {
+  load(file.path("..", "data", paste0(p, ".rda")))
+}
+
+player_table <- function(df) {
+  df$Nationality <- factor(df$Nationality)
+  df$Position <- factor(df$Position)
+  df$Division <- factor(df$Division)
+
+  datatable(
+    df,
+    filter = "top",
+    rownames = FALSE,
+    class = "compact stripe hover nowrap",
+    options = list(pageLength = 15, scrollX = TRUE)
+  )
+}
+```
+
+::: {.panel-tabset}
+
+## Goalkeepers
+
+```{r}
+player_table(gk)
+```
+
+## Central Defenders
+
+```{r}
+player_table(dc)
+```
+
+## Wing Backs
+
+```{r}
+player_table(wb)
+```
+
+## Midfielders
+
+```{r}
+player_table(cm)
+```
+
+## Wingers
+
+```{r}
+player_table(w)
+```
+
+## Forwards
+
+```{r}
+player_table(fw)
+```
+
+:::
+
+```{=html}
+<script>
+document.addEventListener("shown.bs.tab", function () {
+  $.fn.dataTable.tables({ visible: true, api: true }).columns.adjust();
+});
+</script>
+```

@@ -10,8 +10,6 @@ Authors@R: c(
     )
   )
 Description: This package provides a 1-20 rating system for players across 25 leagues.
-Imports:
-    utils
 License: MIT + file LICENSE
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)

@@ -4,9 +4,7 @@
 #' ratings (1–20) for easier interpretation.
 #'
 #' @return A data frame with defender performance metrics.
-#' @importFrom utils data
 #' @export
 get_dc <- function() {
-  data("dc", package = "DataScouteR")
-  dc
+  DataScouteR::dc
 }

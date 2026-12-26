@@ -13,13 +13,13 @@
 A data frame with the columns Player, Nationality, Position, Team
 and Division, followed by one column for each rating (1–20).
 
-An object of class \code{tbl_df} (inherits from \code{tbl}, \code{data.frame}) with 1188 rows and 19 columns.
+An object of class \code{tbl_df} (inherits from \code{tbl}, \code{data.frame}) with 1366 rows and 19 columns.
 
-An object of class \code{tbl_df} (inherits from \code{tbl}, \code{data.frame}) with 1895 rows and 19 columns.
+An object of class \code{tbl_df} (inherits from \code{tbl}, \code{data.frame}) with 2111 rows and 19 columns.
 
-An object of class \code{tbl_df} (inherits from \code{tbl}, \code{data.frame}) with 1245 rows and 19 columns.
+An object of class \code{tbl_df} (inherits from \code{tbl}, \code{data.frame}) with 1417 rows and 19 columns.
 
-An object of class \code{tbl_df} (inherits from \code{tbl}, \code{data.frame}) with 837 rows and 19 columns.
+An object of class \code{tbl_df} (inherits from \code{tbl}, \code{data.frame}) with 999 rows and 19 columns.
 }
 \usage{
 dc

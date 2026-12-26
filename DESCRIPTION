@@ -1,7 +1,7 @@
 Package: DataScouteR
 Type: Package
 Title: Football Player Scouting Metrics Scaled to 1–20
-Version: 0.5.0
+Version: 0.5.1
 Authors@R: c(
     person(
       "Marios", "Choudetsanakis",
@@ -9,7 +9,7 @@ Authors@R: c(
       role = c("aut", "cre")
     )
   )
-Description: This package provides a 1-20 rating system for players across 25 leagues.
+Description: This package provides a 1-20 rating system for players across 28 leagues.
 License: MIT + file LICENSE
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
